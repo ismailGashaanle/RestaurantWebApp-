@@ -1,0 +1,23 @@
+{
+  "name": "restuarntwebapp",
+  "version": "1.0.0",
+
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel index.html",
+    "test": "echo \"Error: no test specified\" && exit 1"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "parcel": "^2.16.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.6",
+    "tailwindcss": "^4.1.17"
+  }
+}
